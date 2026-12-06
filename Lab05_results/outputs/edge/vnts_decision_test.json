@@ -1,0 +1,12 @@
+{
+  "threshold": 0.9,
+  "consecutive": 1,
+  "known_events": 20,
+  "unknown_events": 10,
+  "false_accept": 3,
+  "false_reject": 19,
+  "wrong_class": 0,
+  "false_accept_rate": 0.3,
+  "false_reject_rate": 0.95,
+  "mean_delay_ms": 0.0
+}

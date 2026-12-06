@@ -1,0 +1,63 @@
+{
+  "dataset": "vnts",
+  "source": "videos/vnts/dev.avi",
+  "source_sha256": "3326f70cdffa6f79f5564dfe8cb9c3bff9617992f4a5acbc1edfa523057d99a6",
+  "variant": "int8",
+  "threads": 4,
+  "threshold": 0.8,
+  "consecutive": 3,
+  "roi_fraction": 0.65,
+  "frames": 1800,
+  "duration_s": 11.072067621000315,
+  "fps": 162.57126144948325,
+  "width": 320,
+  "height": 240,
+  "source_fps": 20.0,
+  "startup_ms": 42.20803199996226,
+  "rss_warmup_bytes": 91086848,
+  "rss_sampled_max_bytes": 102387712,
+  "temp_start_c": 42.355,
+  "temp_end_c": 53.556,
+  "throttled": "throttled=0x0",
+  "display": false,
+  "record": true,
+  "stage_stats": {
+    "capture_ms": {
+      "mean": 0.8675037138861322,
+      "p50": 0.8438644999841927,
+      "p95": 0.9228066500099885,
+      "max": 7.369616999767459
+    },
+    "preprocess_ms": {
+      "mean": 1.1488391666653621,
+      "p50": 1.1273070001607266,
+      "p95": 1.1713116502505727,
+      "max": 26.389638000182458
+    },
+    "infer_ms": {
+      "mean": 1.0601024811151345,
+      "p50": 1.0337799999433628,
+      "p95": 1.0993848000453,
+      "max": 5.095892000099411
+    },
+    "postprocess_ms": {
+      "mean": 0.1264245783335759,
+      "p50": 0.12457299999368843,
+      "p95": 0.13481539970143783,
+      "max": 0.2547580002101313
+    },
+    "display_ms": {
+      "mean": 0.24156770444278663,
+      "p50": 0.24435000000266882,
+      "p95": 0.2849647500397623,
+      "max": 3.959862000101566
+    },
+    "total_ms": {
+      "mean": 3.444437644442991,
+      "p50": 3.395569500298734,
+      "p95": 3.501344250025795,
+      "max": 39.058941999883245
+    }
+  },
+  "notes": "Media time assumes constant FPS; sensor latency not measured; encoding excluded from stage totals but included in wall FPS."
+}

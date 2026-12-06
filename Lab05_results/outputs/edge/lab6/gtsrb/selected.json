@@ -1,0 +1,13 @@
+{
+  "variant": "int8",
+  "threads": 4,
+  "constraints_met": true,
+  "fp32_val_f1": 0.5798438322296843,
+  "max_pipeline_p95_ms": 100,
+  "max_macro_f1_drop": 0.02,
+  "graph_hashes": {
+    "fp32": "b294fb3b6273a8188a1082f03219c016ba3d94be65016abcb41ca6ff1acb68f6",
+    "int8": "42c21014c96d1d5ddc261009d9014f9794c1ed4a46b194f08d1528ec86eb5859"
+  },
+  "manifest_sha256": "ca6e3e75d8ba9379fe3668476fb789e26b56d52bb815aa650becdda118dcdca2"
+}

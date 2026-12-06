@@ -1,0 +1,280 @@
+{
+  "dataset": "VNTS",
+  "source_lab": "Lab04",
+  "checkpoint": "source checkpoint retained in original Lab04 archive; not deployed to target",
+  "model": "TrafficCNN",
+  "variant": "TinyCNN",
+  "channels": [
+    16,
+    32,
+    64
+  ],
+  "pruning": {
+    "method": "global L1 magnitude, unstructured, Conv+Linear weights",
+    "target": 0.6,
+    "actual_weight_sparsity_pct": 60.0,
+    "finetune_lr": 0.0001,
+    "finetune_epochs": 8,
+    "storage": "dense FP32 tensors containing zeros"
+  },
+  "input": {
+    "name": "images",
+    "shape": [
+      "N",
+      3,
+      48,
+      48
+    ],
+    "dtype": "float32",
+    "layout": "NCHW",
+    "color": "RGB",
+    "resize": "PIL bilinear 48x48",
+    "scaling": "uint8 / 255.0",
+    "normalization": {
+      "mean": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "std": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "output": {
+    "name": "logits",
+    "shape": [
+      "N",
+      52
+    ],
+    "dtype": "float32 logits",
+    "class_names": [
+      "0",
+      "1",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "2",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "3",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "4",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46",
+      "47",
+      "48",
+      "49",
+      "5",
+      "50",
+      "51",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "index_to_label": {
+      "0": "0",
+      "1": "1",
+      "2": "10",
+      "3": "11",
+      "4": "12",
+      "5": "13",
+      "6": "14",
+      "7": "15",
+      "8": "16",
+      "9": "17",
+      "10": "18",
+      "11": "19",
+      "12": "2",
+      "13": "20",
+      "14": "21",
+      "15": "22",
+      "16": "23",
+      "17": "24",
+      "18": "25",
+      "19": "26",
+      "20": "27",
+      "21": "28",
+      "22": "29",
+      "23": "3",
+      "24": "30",
+      "25": "31",
+      "26": "32",
+      "27": "33",
+      "28": "34",
+      "29": "35",
+      "30": "36",
+      "31": "37",
+      "32": "38",
+      "33": "39",
+      "34": "4",
+      "35": "40",
+      "36": "41",
+      "37": "42",
+      "38": "43",
+      "39": "44",
+      "40": "45",
+      "41": "46",
+      "42": "47",
+      "43": "48",
+      "44": "49",
+      "45": "5",
+      "46": "50",
+      "47": "51",
+      "48": "6",
+      "49": "7",
+      "50": "8",
+      "51": "9"
+    }
+  },
+  "onnx": {
+    "fp32_path": "model_fp32.onnx",
+    "path": "model_int8_qdq.onnx",
+    "execution_provider": "CPUExecutionProvider"
+  },
+  "quantization": {
+    "format": "QDQ",
+    "activation": "UINT8 asymmetric per-tensor",
+    "weight": "INT8 symmetric per-channel",
+    "calibration_dataset": "VNTS train only",
+    "method": "MinMax",
+    "samples": 64,
+    "selection": "best validation Macro-F1 then Accuracy then latency"
+  },
+  "limitations": [
+    "QDQ nodes do not guarantee all runtime arithmetic is INT8",
+    "INT8 speed depends on target hardware/provider"
+  ],
+  "golden_thresholds": {
+    "tensor_max_abs": 1e-06,
+    "fp32_logit_max_abs": 0.001,
+    "fp32_top1_agreement": 1.0,
+    "int8": "diagnostic; validation Macro-F1 drop <= 0.02"
+  },
+  "runtime": {
+    "provider": "CPUExecutionProvider",
+    "batch": 1,
+    "threads_to_test": [
+      1,
+      2,
+      4
+    ]
+  },
+  "source_checkpoint_sha256": "a75ced5f1741e3e6bdac6c34749364f0b13dbedcf62ca054a24cdb016ebb5101",
+  "graphs": {
+    "fp32": {
+      "file": "model_fp32.onnx",
+      "sha256": "60f7c52113947f6fc004e13e3465a129bb33aa7039f92b38daf032b16afbe0af",
+      "source_sha256": "60f7c52113947f6fc004e13e3465a129bb33aa7039f92b38daf032b16afbe0af",
+      "bytes": 123225,
+      "opset": {
+        "ai.onnx": 18
+      },
+      "operators": {
+        "Conv": 3,
+        "Relu": 3,
+        "MaxPool": 2,
+        "ReduceMean": 1,
+        "Reshape": 1,
+        "Gemm": 1
+      },
+      "external_data": [],
+      "input_name": "images",
+      "input_shape": [
+        "batch",
+        3,
+        48,
+        48
+      ],
+      "input_dtype": "FLOAT",
+      "output_name": "logits",
+      "output_shape": [
+        "batch",
+        52
+      ],
+      "output_dtype": "FLOAT"
+    },
+    "int8": {
+      "file": "model_int8_qdq.onnx",
+      "sha256": "0178cada2b0cf5d24ef45df94dfeb816bd6804f9f4aa897e46e3ef909d9efca5",
+      "source_sha256": "0178cada2b0cf5d24ef45df94dfeb816bd6804f9f4aa897e46e3ef909d9efca5",
+      "bytes": 49173,
+      "opset": {
+        "ai.onnx": 18
+      },
+      "operators": {
+        "DequantizeLinear": 16,
+        "QuantizeLinear": 8,
+        "Conv": 3,
+        "Relu": 3,
+        "MaxPool": 2,
+        "ReduceMean": 1,
+        "Reshape": 1,
+        "Gemm": 1
+      },
+      "external_data": [],
+      "input_name": "images",
+      "input_shape": [
+        "batch",
+        3,
+        48,
+        48
+      ],
+      "input_dtype": "FLOAT",
+      "output_name": "logits",
+      "output_shape": [
+        "batch",
+        52
+      ],
+      "output_dtype": "FLOAT"
+    }
+  },
+  "lab04_numerical_reference": {
+    "MaxAbsError": 1.1444091796875e-05,
+    "MeanAbsError": 8.281101652084557e-07,
+    "RMSE": 1.1686865448167914e-06,
+    "CosineSimilarity": 0.9999999999999931,
+    "Top1Agreement": 1.0
+  },
+  "dataset_manifest_sha256": "8762a61fa05999c0291194375da4a29c2c9d0d8147c839bddbb00158840940d5",
+  "split_counts": {
+    "test": 1119,
+    "val": 1162
+  },
+  "split_provenance": "Lab03 vnts_split.csv (group split)",
+  "source_split_sha256": "d87a897ad0d4eaf1e427d3d4ce6b8a7852e688d617069534ec6b9dd2e7eefa7b",
+  "golden_sha256": "02aa74292d8ae602fbc8bd0c02eb991eee01d1ff1bcc5152b8038bc04c00c7a3",
+  "golden_reference": "Host ONNX FP32, Lab04 PIL preprocessing, 32 validation images, seed 42"
+}

@@ -1,0 +1,330 @@
+{
+  "dataset": "vnts",
+  "role": "eval",
+  "source_type": "synthetic_from_dataset_crops",
+  "split": "test",
+  "seed": 43,
+  "width": 320,
+  "height": 240,
+  "fps": 20,
+  "roi_fraction": 0.65,
+  "event_seconds": 3,
+  "known_events": 20,
+  "unknown_events": 10,
+  "frames": 1800,
+  "media_duration_s": 90.0,
+  "video_sha256": "1dab42b359e74c880a4a0f676149d2f48807b95fd042d747c10e516fffe97f37",
+  "events": [
+    {
+      "event_id": 1,
+      "start_ms": 0,
+      "end_ms": 3000,
+      "label_index": "35",
+      "path": "images/test/001578.jpg",
+      "split": "test",
+      "sha256": "8e3b2307a5d8de0432f19b001f7a089d4e486ed8bb0f9d2bd6044ee86e163556",
+      "group": "2193",
+      "class_name": "40"
+    },
+    {
+      "event_id": 2,
+      "start_ms": 3000,
+      "end_ms": 6000,
+      "label_index": "UNKNOWN",
+      "type": "synthetic_texture",
+      "seed": 43,
+      "texture_id": 0
+    },
+    {
+      "event_id": 3,
+      "start_ms": 6000,
+      "end_ms": 9000,
+      "label_index": "49",
+      "path": "images/test/002146.jpg",
+      "split": "test",
+      "sha256": "2be16cd567661d2de38a027750bdc42e34080b691774d4a34b0a2aec3f23651c",
+      "group": "0335",
+      "class_name": "7"
+    },
+    {
+      "event_id": 4,
+      "start_ms": 9000,
+      "end_ms": 12000,
+      "label_index": "15",
+      "path": "images/test/000819.jpg",
+      "split": "test",
+      "sha256": "49ccb7438070a2cd58ed3ac97f17db6450dc7b78b7cff3d5b7025d5c67c7df76",
+      "group": "0767",
+      "class_name": "22"
+    },
+    {
+      "event_id": 5,
+      "start_ms": 12000,
+      "end_ms": 15000,
+      "label_index": "UNKNOWN",
+      "type": "synthetic_texture",
+      "seed": 43,
+      "texture_id": 1
+    },
+    {
+      "event_id": 6,
+      "start_ms": 15000,
+      "end_ms": 18000,
+      "label_index": "1",
+      "path": "images/test/000081.jpg",
+      "split": "test",
+      "sha256": "a30cf579984c62dfd918497f65221aefc610f88d72e0dcf2d0816b43c01093d0",
+      "group": "0464",
+      "class_name": "1"
+    },
+    {
+      "event_id": 7,
+      "start_ms": 18000,
+      "end_ms": 21000,
+      "label_index": "8",
+      "path": "images/test/000592.jpg",
+      "split": "test",
+      "sha256": "7e302501d98e63c3c9508aaf8886734de71b669656f9e50833415452ab1a35c9",
+      "group": "0574",
+      "class_name": "16"
+    },
+    {
+      "event_id": 8,
+      "start_ms": 21000,
+      "end_ms": 24000,
+      "label_index": "UNKNOWN",
+      "type": "synthetic_texture",
+      "seed": 43,
+      "texture_id": 2
+    },
+    {
+      "event_id": 9,
+      "start_ms": 24000,
+      "end_ms": 27000,
+      "label_index": "18",
+      "path": "images/test/000997.jpg",
+      "split": "test",
+      "sha256": "084fcf19014ce49fe7426513422e2498f72047d8048a404e91995b37e133ab0e",
+      "group": "1285",
+      "class_name": "25"
+    },
+    {
+      "event_id": 10,
+      "start_ms": 27000,
+      "end_ms": 30000,
+      "label_index": "36",
+      "path": "images/test/001630.jpg",
+      "split": "test",
+      "sha256": "004df584d3c583045f14e46fa1b06626be6917dbaca5ef175059eb6814fe35a5",
+      "group": "0584",
+      "class_name": "41"
+    },
+    {
+      "event_id": 11,
+      "start_ms": 30000,
+      "end_ms": 33000,
+      "label_index": "UNKNOWN",
+      "type": "synthetic_texture",
+      "seed": 43,
+      "texture_id": 3
+    },
+    {
+      "event_id": 12,
+      "start_ms": 33000,
+      "end_ms": 36000,
+      "label_index": "42",
+      "path": "images/test/001876.jpg",
+      "split": "test",
+      "sha256": "2ebc9120310407a84010d5452be36b0d237d3bfe7a6c2e5ffc480573337cecab",
+      "group": "3177",
+      "class_name": "47"
+    },
+    {
+      "event_id": 13,
+      "start_ms": 36000,
+      "end_ms": 39000,
+      "label_index": "45",
+      "path": "images/test/001967.jpg",
+      "split": "test",
+      "sha256": "7a682bd779ceebdaf087363a973eecda45bf3944cc6df793057103f70d0e18bf",
+      "group": "0176",
+      "class_name": "5"
+    },
+    {
+      "event_id": 14,
+      "start_ms": 39000,
+      "end_ms": 42000,
+      "label_index": "UNKNOWN",
+      "type": "synthetic_texture",
+      "seed": 43,
+      "texture_id": 4
+    },
+    {
+      "event_id": 15,
+      "start_ms": 42000,
+      "end_ms": 45000,
+      "label_index": "48",
+      "path": "images/test/002118.jpg",
+      "split": "test",
+      "sha256": "8abdb43cf5626c168c82b525a94ad578790a96a8d22b7cec6cc65327752d8dcd",
+      "group": "3061",
+      "class_name": "6"
+    },
+    {
+      "event_id": 16,
+      "start_ms": 45000,
+      "end_ms": 48000,
+      "label_index": "6",
+      "path": "images/test/000578.jpg",
+      "split": "test",
+      "sha256": "3ebf749c2eda0d98703b08cc24d031062a89774c239e82e10ee89cd6fa781144",
+      "group": "3146",
+      "class_name": "14"
+    },
+    {
+      "event_id": 17,
+      "start_ms": 48000,
+      "end_ms": 51000,
+      "label_index": "UNKNOWN",
+      "type": "synthetic_texture",
+      "seed": 43,
+      "texture_id": 5
+    },
+    {
+      "event_id": 18,
+      "start_ms": 51000,
+      "end_ms": 54000,
+      "label_index": "43",
+      "path": "images/test/001886.jpg",
+      "split": "test",
+      "sha256": "565d383d97c164c15f56c5ad3c83f898107ced5d1af5d303d287ce7e6f801b75",
+      "group": "3102",
+      "class_name": "48"
+    },
+    {
+      "event_id": 19,
+      "start_ms": 54000,
+      "end_ms": 57000,
+      "label_index": "2",
+      "path": "images/test/000292.jpg",
+      "split": "test",
+      "sha256": "eef1b4127872c3c86c57d3c0b765ede69ec9434fe4683e9b78e4f9837b24fdd1",
+      "group": "2336",
+      "class_name": "10"
+    },
+    {
+      "event_id": 20,
+      "start_ms": 57000,
+      "end_ms": 60000,
+      "label_index": "UNKNOWN",
+      "type": "synthetic_texture",
+      "seed": 43,
+      "texture_id": 6
+    },
+    {
+      "event_id": 21,
+      "start_ms": 60000,
+      "end_ms": 63000,
+      "label_index": "13",
+      "path": "images/test/000811.jpg",
+      "split": "test",
+      "sha256": "3bd131769d754188fa4895c3743913ca949e531f8358bd2f53a67b1ee6a4e1ff",
+      "group": "1691",
+      "class_name": "20"
+    },
+    {
+      "event_id": 22,
+      "start_ms": 63000,
+      "end_ms": 66000,
+      "label_index": "38",
+      "path": "images/test/001710.jpg",
+      "split": "test",
+      "sha256": "7036f9d06225fe7071a80049daf348079f6a525c65477902a976e7e010b31e26",
+      "group": "0591",
+      "class_name": "43"
+    },
+    {
+      "event_id": 23,
+      "start_ms": 66000,
+      "end_ms": 69000,
+      "label_index": "UNKNOWN",
+      "type": "synthetic_texture",
+      "seed": 43,
+      "texture_id": 7
+    },
+    {
+      "event_id": 24,
+      "start_ms": 69000,
+      "end_ms": 72000,
+      "label_index": "28",
+      "path": "images/test/001260.jpg",
+      "split": "test",
+      "sha256": "a88d7e34b31f9d7c25bd438b79a1d5ff50ffe3a5aefc922bababc54c6c3e77af",
+      "group": "0420",
+      "class_name": "34"
+    },
+    {
+      "event_id": 25,
+      "start_ms": 72000,
+      "end_ms": 75000,
+      "label_index": "41",
+      "path": "images/test/001803.jpg",
+      "split": "test",
+      "sha256": "7093e5cdcbc1d88b9c1585862c0772b81995c88c1740bea0c5d2d3cd04bd2729",
+      "group": "1359",
+      "class_name": "46"
+    },
+    {
+      "event_id": 26,
+      "start_ms": 75000,
+      "end_ms": 78000,
+      "label_index": "UNKNOWN",
+      "type": "synthetic_texture",
+      "seed": 43,
+      "texture_id": 8
+    },
+    {
+      "event_id": 27,
+      "start_ms": 78000,
+      "end_ms": 81000,
+      "label_index": "16",
+      "path": "images/test/000867.jpg",
+      "split": "test",
+      "sha256": "a44b08bd6e70cb05b9ef170521aad66f717e08bc266455a655ecd933e5eaa31d",
+      "group": "1023",
+      "class_name": "23"
+    },
+    {
+      "event_id": 28,
+      "start_ms": 81000,
+      "end_ms": 84000,
+      "label_index": "5",
+      "path": "images/test/000464.jpg",
+      "split": "test",
+      "sha256": "feb64e4cd9623cef490578235624bf2490b7bb33e8fa076dc68d2fc09c51ea35",
+      "group": "0445",
+      "class_name": "13"
+    },
+    {
+      "event_id": 29,
+      "start_ms": 84000,
+      "end_ms": 87000,
+      "label_index": "UNKNOWN",
+      "type": "synthetic_texture",
+      "seed": 43,
+      "texture_id": 9
+    },
+    {
+      "event_id": 30,
+      "start_ms": 87000,
+      "end_ms": 90000,
+      "label_index": "7",
+      "path": "images/test/000589.jpg",
+      "split": "test",
+      "sha256": "325dd6705271a849f7ff83e99da0311d692622d3ddc894ef27ae07471e8131d4",
+      "group": "0457",
+      "class_name": "15"
+    }
+  ],
+  "limitations": "Static crop repeated across frames, synthetic textures for UNKNOWN, MJPG compression; no physical camera or real-scene claim."
+}

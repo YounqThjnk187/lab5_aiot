@@ -1,0 +1,3 @@
+variant,threads,input_max_abs,input_mae,input_rmse,ref_tensor_max_abs,ref_tensor_mae,ref_tensor_rmse,ref_tensor_top1_agreement,actual_tensor_max_abs,actual_tensor_mae,actual_tensor_rmse,actual_tensor_top1_agreement,status
+fp32,1,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,PASS
+int8,1,0.0,0.0,0.0,20.35863494873047,1.47753797887505,2.829505308595417,0.71875,20.35863494873047,1.47753797887505,2.829505308595417,0.71875,DIAGNOSTIC

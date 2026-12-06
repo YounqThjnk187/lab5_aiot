@@ -1,0 +1,66 @@
+{
+  "dataset": "vnts",
+  "source": "/home/thinhdq/Lab05/videos/vnts/dev.avi",
+  "source_sha256": "3326f70cdffa6f79f5564dfe8cb9c3bff9617992f4a5acbc1edfa523057d99a6",
+  "variant": "int8",
+  "threads": 4,
+  "threshold": 0.9,
+  "consecutive": 1,
+  "roi_fraction": 0.65,
+  "frames": 83525,
+  "duration_s": 300.0011152259999,
+  "fps": 278.41563167882924,
+  "width": 320,
+  "height": 240,
+  "source_fps": 20.0,
+  "startup_ms": 20.087475999844173,
+  "rss_warmup_bytes": 89767936,
+  "rss_sampled_max_bytes": 165871616,
+  "temp_start_c": 45.277,
+  "temp_end_c": 61.348,
+  "throttled": "throttled=0x0",
+  "display": false,
+  "record": false,
+  "stage_stats": {
+    "capture_ms": {
+      "mean": 0.8613699068894503,
+      "p50": 0.848252999730903,
+      "p95": 0.9163015999547498,
+      "max": 14.924085000075138
+    },
+    "preprocess_ms": {
+      "mean": 1.0877719054296882,
+      "p50": 1.0781780001707375,
+      "p95": 1.1233627998990414,
+      "max": 26.20502799982205
+    },
+    "infer_ms": {
+      "mean": 1.0351833606114536,
+      "p50": 1.0221039997304615,
+      "p95": 1.0771410002234916,
+      "max": 5.135558000347373
+    },
+    "postprocess_ms": {
+      "mean": 0.12605110954888454,
+      "p50": 0.12387000015223748,
+      "p95": 0.1323320001574757,
+      "max": 1.0290489999533747
+    },
+    "display_ms": {
+      "mean": 0.23977238459121825,
+      "p50": 0.24183200002880767,
+      "p95": 0.2837760002876166,
+      "max": 3.975936000188085
+    },
+    "total_ms": {
+      "mean": 3.350148667070695,
+      "p50": 3.3369220000167843,
+      "p95": 3.42445879978186,
+      "max": 39.452087999961805
+    }
+  },
+  "notes": "Media time assumes constant FPS; sensor latency not measured; encoding excluded from stage totals but included in wall FPS. Repeated development video decoded as fast as possible; timestamps in frame CSV are cumulative media-frame time. Actual wall duration in duration_s; no sensor latency or live camera evaluation.",
+  "test_type": "looped_saved_video_wall_clock_no_camera",
+  "requested_wall_s": 300.0,
+  "video_restarts": 46
+}
